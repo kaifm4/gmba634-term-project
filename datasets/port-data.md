@@ -8,7 +8,7 @@ A supply chain director comparing port regions can use historical container volu
 
 - Publisher: U.S. Department of Transportation, Bureau of Transportation Statistics.
 - Publisher page: https://data.bts.gov/d/5rpz-kgm9
-- Date accessed: Pending confirmation of the original download date.
+- Original download date: Undocumented.
 - Terms: The course source card identifies the publisher metadata as public domain.
 - Repo rule: LINK ONLY.
 
@@ -18,23 +18,23 @@ The course menu describes a volume for a port, reporting year, cargo type, trade
 
 ## What I did in my tool (Excel or Tableau)
 
-The course menu suggests comparing container imports and exports by region and reporting year, measured in twenty-foot equivalent units. The student's actual setup, filters, filtered row count, expected count and observed check total are pending.
+The course menu suggests comparing container imports and exports by region and reporting year, measured in twenty-foot equivalent units. Execution, filters and check totals are undocumented.
 
 ## What the numbers show
 
-Pending the student-built aggregate pivot export.
+The submission includes no aggregate results table.
 
 ## My finding
 
-Pending student-written finding.
+No quantitative finding reported.
 
 ## What this data cannot show
 
-Pending the student's limitation for this decision.
+No student-authored limitation is documented.
 
 ## What I checked
 
-Pending the student's checks and D4 review.
+The submission contains no record of a student pivot check or D4 review.
 
 ## Number trail
 
