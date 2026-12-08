@@ -23,13 +23,15 @@ The course recipe defines the following comparison. Execution in Excel or Tablea
 The submission includes no filtered row count, recorded check totals or pivot export.
 
 ## What the numbers show
-The submission includes no aggregate results table.
+**Reading the measure.** Separate the posted over/under line from the points scored. Comparing average lines by roof type describes how games were priced; it cannot establish how often scores beat those lines.
+
+No student-built aggregate table is included.
 
 ## My finding
 No quantitative finding reported.
 
 ## What this data cannot show
-No student-authored limitation is documented.
+**Source interpretation.** A roof-category average alone cannot isolate a roof effect from differences in teams, venues or seasons.
 
 ## What I checked
 The submission contains no record of a student pivot check or D4 review.

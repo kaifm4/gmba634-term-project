@@ -22,7 +22,9 @@ The course menu suggests comparing container imports and exports by region and r
 
 ## What the numbers show
 
-The submission includes no aggregate results table.
+**Reading the measure.** Compare loaded container imports for the same reporting years and units before shortlisting regions. Adding a port subtotal to its component trade rows would count the same cargo twice.
+
+No student-built aggregate table is included.
 
 ## My finding
 
@@ -30,7 +32,7 @@ No quantitative finding reported.
 
 ## What this data cannot show
 
-No student-authored limitation is documented.
+**Source interpretation.** Historical cargo volume measures activity. A carrier contract also depends on available sailings, transit time and quoted rates.
 
 ## What I checked
 

@@ -23,13 +23,15 @@ The course recipe defines the following comparison. Execution in Excel or Tablea
 The submission includes no filtered row count, recorded check totals or pivot export.
 
 ## What the numbers show
-The submission includes no aggregate results table.
+**Reading the measure.** Use the ordinary reporting periods before summing annual trips. The special period codes overlap with months already represented, so including both would count trips twice.
+
+No student-built aggregate table is included.
 
 ## My finding
 No quantitative finding reported.
 
 ## What this data cannot show
-No student-authored limitation is documented.
+**Source interpretation.** System totals can identify cities worth studying. Choosing a dock location requires station-level demand and information about nearby alternatives.
 
 ## What I checked
 The submission contains no record of a student pivot check or D4 review.
