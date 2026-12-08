@@ -1,0 +1,7 @@
+title: Public data for real decisions
+baseurl: /gmba634-term-project
+defaults:
+  - scope:
+      path: ''
+    values:
+      layout: default
