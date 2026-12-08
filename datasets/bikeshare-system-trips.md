@@ -6,7 +6,7 @@ A city transportation director compares annual trip totals across systems to dec
 ## Data
 - Publisher: U.S. Department of Transportation, Bureau of Transportation Statistics
 - Link: https://data.bts.gov/d/cvai-skrf
-- Date accessed: Pending student-confirmed download date.
+- Original download date: Undocumented.
 - License or terms: Public Domain U.S. Government, per [publisher terms](https://www.usa.gov/government-works).
 - Repo rule: LINK ONLY
 
@@ -14,28 +14,25 @@ A city transportation director compares annual trip totals across systems to dec
 One row summarizes trips for a bikeshare system, year, assigned reporting period and trip type.
 
 ## What I did in my tool (Excel or Tableau)
-The course recipe specifies the setup below. Student execution and results are pending.
+The course recipe defines the following comparison. Execution in Excel or Tableau is undocumented.
 
-- Columns planned: Alternate system name (`sysname_alt`), year (`year`), assigned reporting period (`assigned_month`), trip count (`num_trip`) and trip type (`trip_type`).
-- Planned filters: Use assigned months 1 through 12 to exclude overlapping reporting codes. Retain each trip type.
-- Planned main pivot: Rows are system names, columns are years and values are summed trip counts.
-- Planned check pivot: Same rows and columns, counting nonblank trip-count records.
-- Rows after my filters: Pending actual filtered row count.
-- Check pivot expected count: Pending the count recorded before viewing the check pivot.
-- Check pivot observed count: Pending the check pivot grand total and any mismatch explanation.
-- Pivot file: Pending student export at `analysis/bikeshare-system-trips-pivot.csv`.
+- Source columns: Alternate system name (`sysname_alt`), year (`year`), assigned reporting period (`assigned_month`), trip count (`num_trip`) and trip type (`trip_type`).
+- Recipe filters: Use assigned months 1 through 12 to exclude overlapping reporting codes. Retain each trip type.
+- Recipe main pivot: Rows are system names, columns are years and values are summed trip counts.
+- Recipe check pivot: Same rows and columns, counting nonblank trip-count records.
+The submission includes no filtered row count, recorded check totals or pivot export.
 
 ## What the numbers show
-Pending the student-built main pivot with row and column labels.
+The submission includes no aggregate results table.
 
 ## My finding
-Pending student-written finding.
+No quantitative finding reported.
 
 ## What this data cannot show
-Pending the student’s specific limitation and why it matters for the decision.
+No student-authored limitation is documented.
 
 ## What I checked
-Pending the student’s checks, the course’s per-dataset AI check (D4) and any documented before-and-after correction.
+The submission contains no record of a student pivot check or D4 review.
 
 ## Number trail
-See the [number trail](https://github.com/kaifm4/gmba634-term-project/blob/main/analysis/number-trail.md). Entries are pending the student’s finding and exact pivot references.
+See the [number trail](https://github.com/kaifm4/gmba634-term-project/blob/main/analysis/number-trail.md).
