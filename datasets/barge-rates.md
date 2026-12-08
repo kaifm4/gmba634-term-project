@@ -23,13 +23,15 @@ The course recipe defines the following comparison. Execution in Excel or Tablea
 The submission includes no filtered row count, recorded check totals or pivot export.
 
 ## What the numbers show
-The submission includes no aggregate results table.
+**Reading the measure.** Compare average dollars per ton at each river location over the same full years. Leave missing weekly quotes blank: entering zero would pull the average down.
+
+No student-built aggregate table is included.
 
 ## My finding
 No quantitative finding reported.
 
 ## What this data cannot show
-No student-authored limitation is documented.
+**Source interpretation.** A location average can guide a request for quotes. A shipper still needs a quote for its own loading week and shipment.
 
 ## What I checked
 The submission contains no record of a student pivot check or D4 review.

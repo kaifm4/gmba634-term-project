@@ -18,7 +18,7 @@ This GMBA 634 final project documents four decisions: selecting a port region, b
 The [number trail](https://github.com/kaifm4/gmba634-term-project/blob/main/analysis/number-trail.md) documents the scope of the numerical evidence in this submission.
 
 ## How I used AI
-I identified the port workbook and fallback datasets and used AI to organize the pages, document sources and design the site.
+I selected the project materials and used AI to organize the pages, explain how to interpret the source measures and design the site.
 
 ## Data notes
 The [source cards](https://github.com/kaifm4/gmba634-term-project/blob/main/data/SOURCES.md) record the publishers, links and terms. Each dataset is LINK ONLY.
